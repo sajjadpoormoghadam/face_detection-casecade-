@@ -8,7 +8,7 @@ def face_detection(img):
     face_rect = face_cascade.detectMultiScale(gray, scaleFactor=1.2, minNeighbors=5)
 
     for (x, y, w, h) in face_rect:
-        cv2.rectangle(face_img, (x, y), (x + w, y + h), (255, 255, 255), 10)
+        cv2.rectangle(face_img, (x, y), (x + w, y + h), (255, 0, 0), 10)
 
     return face_img
 
